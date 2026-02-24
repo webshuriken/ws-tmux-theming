@@ -1,6 +1,7 @@
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
+// A button component that supports different intents, sizes, and active states using class-variance-authority for styling.
 const button = cva(
   [
     'border rounded shadow-md transition active:scale-90 hover:shadown-none motion-reduce:transition-none motion-reduce:hover:transform-none',
