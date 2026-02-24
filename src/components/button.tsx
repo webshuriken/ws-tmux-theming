@@ -98,11 +98,15 @@ export interface ButtonProps
 
 export default function Button({
   intent,
+  size,
   active,
   className,
   ...props
 }: ButtonProps) {
   return (
-    <button className={cn(button({ intent, active }), className)} {...props} />
+    <button
+      className={cn(button({ intent, size, active }), className)}
+      {...props}
+    />
   );
 }
