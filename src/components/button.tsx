@@ -54,14 +54,6 @@ const button = cva(
           'active:bg-blue-500/30',
           'active:text-blue-500',
         ],
-        main_nav: [
-          'bg-none',
-          'text-black',
-          'border-none',
-          'shadown-none',
-          'hover:bg-blue-500/30',
-          'active:bg-blue-500/30',
-        ],
       },
       size: {
         default: ['py-2 px-4'],
@@ -77,11 +69,6 @@ const button = cva(
         intent: 'create_nav',
         active: true,
         className: 'text-blue-500',
-      },
-      {
-        intent: 'main_nav',
-        active: true,
-        className: 'underline',
       },
     ],
     defaultVariants: {
